@@ -8,8 +8,7 @@ import { cn } from '@/lib/utils';
 const navItems = [
   { name: 'Dashboard', href: '/', icon: LayoutDashboard },
   { name: 'Upload', href: '/upload', icon: FileUp },
-  { name: 'History', href: '/history', icon: History },
-  { name: 'Search', href: '/search', icon: Search },
+  { name: 'Search & History', href: '/search', icon: Search },
 ];
 
 export function Sidebar() {
